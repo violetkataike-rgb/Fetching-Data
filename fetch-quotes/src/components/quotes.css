@@ -1,0 +1,17 @@
+.unordered{
+    list-style: none;
+}
+
+#author{
+    font-style: italic;
+    padding-bottom: 20px;
+}
+
+.quote{
+    color: black;
+}
+
+.nuggets{
+    padding: 20px ;
+    text-decoration: underline;
+}
